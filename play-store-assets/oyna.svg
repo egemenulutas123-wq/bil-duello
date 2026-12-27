@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="56" viewBox="0 0 280 56">
+  <title>Google Play’de oyna</title>
+  <rect x="1" y="1" width="278" height="54" rx="27" fill="#b92038" stroke="#ff6174" stroke-width="2"/>
+  <path d="M27 17L45 28L27 39Z" fill="#fff"/>
+  <text x="59" y="35" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">Google Play’de oyna</text>
+  <path d="M241 33L252 22M242 22H252V32" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

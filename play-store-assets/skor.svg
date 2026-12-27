@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">Klasik düelloda iki doğru cevap</title>
+  <desc id="desc">Sen 7 saniye kala 24 puan, rakibin 2 saniye kala 14 puan kazandı.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#36172a"/><stop offset=".45" stop-color="#101329"/><stop offset="1" stop-color="#182652"/>
+    </linearGradient>
+    <linearGradient id="fire"><stop stop-color="#ed374b"/><stop offset="1" stop-color="#ffb76e"/></linearGradient>
+    <linearGradient id="ice"><stop stop-color="#7ae8fd"/><stop offset="1" stop-color="#6677ff"/></linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" opacity=".08"/></pattern>
+    <clipPath id="card"><rect width="960" height="240" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)" font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <rect width="960" height="240" fill="url(#night)"/>
+    <rect width="960" height="240" fill="url(#dots)"/>
+    <path d="M-20 0H41L-20 172ZM350 240L448 0H477L379 240Z" fill="#ff5267" opacity=".065"/>
+    <path d="M980 240H919L980 68ZM610 0L512 240H483L581 0Z" fill="#81aaff" opacity=".065"/>
+    <g font-size="19" font-weight="700" letter-spacing="3">
+      <text x="46" y="52" fill="#ffba88">SEN</text>
+      <text x="916" y="52" text-anchor="end" fill="#9ddfff">RAKİBİN</text>
+    </g>
+    <g font-size="92" font-style="italic" font-weight="900" letter-spacing="-4">
+      <text x="38" y="142">24</text><text x="910" y="142" text-anchor="end">14</text>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#d7dcf5">
+      <text x="158" y="140">PUAN</text><text x="802" y="140" text-anchor="end">PUAN</text>
+    </g>
+    <g stroke-width="8" stroke-linecap="round">
+      <path d="M48 168H368M592 168H912" stroke="#fff" opacity=".13"/>
+    </g>
+    <rect x="44" y="164" width="232" height="8" rx="4" fill="url(#fire)"/>
+    <rect x="844" y="164" width="72" height="8" rx="4" fill="url(#ice)"/>
+    <g font-size="22" fill="#f1efff"><text x="44" y="210">7 saniye kala</text><text x="916" y="210" text-anchor="end">2 saniye kala</text></g>
+    <g transform="translate(480 120)">
+      <circle r="71" fill="#11142a" stroke="#343956" stroke-width="2"/>
+      <path d="M-10 63A64 64 0 0 1 -10 -63" fill="none" stroke="url(#fire)" stroke-width="4"/>
+      <path d="M10 -63A64 64 0 0 1 10 63" fill="none" stroke="url(#ice)" stroke-width="4"/>
+      <path d="M-2 -45H24L5 -8H28L-21 48L-8 9H-29Z" fill="#ffc64c"/>
+    </g>
+  </g>
+</svg>
